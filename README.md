@@ -11,7 +11,7 @@
 ### 🚀 About Me
 
 - 🎯 I’m interested in **Cyber Security**, **OSINT**, and **ethical hacking**
-- 🧠 Currently studying **A-Level Biology, Physics & IT (D*D*)**
+- 🧠 Currently studying **A-Level Maths, Physics & IT (D*D*)**
 - 🔧 Projects include:
   - [`VulnScanner`](https://github.com/MTS-27/VulnScanner) – Python-based port + banner scanner
   - [`MindMate`](https://github.com/MTS-27/MindMate) – AI mental health app
