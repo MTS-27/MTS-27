@@ -16,7 +16,7 @@
 
 Undergraduate reading **BSc (Hons) Cybersecurity and Forensics** with a practical focus on offensive security tooling, network vulnerability assessment, and reconnaissance automation. 
 
-Outside of engineering, I am a **World, European, and 2× National Karate Champion** (PK)—bringing the same consistency, tactical discipline, and pressure tolerance into security engineering and research.
+Outside of engineering, I am a **World, European, and 2× National Karate Champion** (🇵🇰)—bringing the same consistency, tactical discipline, and pressure tolerance into security engineering and research.
 
 ---
 
